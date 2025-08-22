@@ -17,7 +17,7 @@ Inspired by general relativity, it combines physics simulations with AI—achiev
 # Installation:
 Clone the repo:
 - git clone https://github.com/Alibek-07/black-hole-simulator.git
-- cd black-hole-simulator
+- cd Black-Hole-Simulator
   
 # Install dependencies:
 - pip install -r requirements.txt
@@ -25,7 +25,7 @@ Clone the repo:
 - pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 
 # Open the Jupyter notebook:
-- jupyter notebook Black_hole_simulator.ipynb
+- Jupyter notebook Black_hole_simulator.ipynb
 
 # Usage
 - Run the notebook cells sequentially:

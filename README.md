@@ -4,7 +4,7 @@ Simulate black hole orbits using Schwarzschild metric. Trains Physics-Informed N
 
 # Warp space-time in code! 
 This project simulates particle orbits around black holes, generates datasets, trains a Physics-Informed Neural Network (PINN) to learn geodesic equations, and a cutting-edge CNN with attention mechanisms to predict black hole masses from lensed images. Perfect for astrophysics enthusiasts, ML practitioners, or internship applications in space tech.
-Inspired by general relativity, it combines physics simulations with AI—achieving 99.97% accuracy in mass prediction. 
+Inspired by general relativity, it combines physics simulations with AI, achieving 99.97% accuracy in mass prediction. 
 
 # Key Features:
 - Physics Simulation: Model particle orbits using Schwarzschild metric and numerical integration.
